@@ -1,3 +1,7 @@
+'use client';
+
+import React, { createContext } from 'react';
+
 import {
   BarChart,
   Bar,
@@ -12,7 +16,7 @@ import {
   Legend,
   ResponsiveContainer,
 } from "recharts";
-import { SalesData } from "../data/sales";
+import { SalesData } from "../../data/sales";
 
 type SalesChartProps = {
   data: SalesData[];
@@ -70,3 +74,4 @@ export const SalesChart = ({ data, chartType = "bar" }: SalesChartProps) => {
     </ResponsiveContainer>
   );
 };
+

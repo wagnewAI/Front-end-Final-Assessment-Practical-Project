@@ -1,8 +1,9 @@
+"use client";
 import { useState } from "react";
-import { salesData, SalesData } from "../data/sales";
-import { SalesChart } from "../organisms/SalesChart";
-import { SalesFilter } from "../molecules/SalesFilter";
-import { Button } from "../atoms/Button";
+import { salesData, SalesData } from "../../data/sales";
+import { SalesChart } from "../../components/organisms/SalesChart";
+import { SalesFilter } from "../../components//molecules/SalesFilter";
+import { Button } from "../../components/atoms/Button";
 
 
 
